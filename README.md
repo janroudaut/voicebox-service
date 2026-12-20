@@ -246,3 +246,8 @@ docker compose up -d --build
 # GPU mode
 docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
 ```
+
+## License
+
+[WTFPL](http://www.wtfpl.net/) — Do What The Fuck You Want To Public License. See `LICENSE`.
+Applies to this wrapper only: [Voicebox](https://github.com/jamiepine/voicebox) and the models keep their own licenses.
